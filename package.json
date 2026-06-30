@@ -1,0 +1,40 @@
+{
+  "name": "hivemind",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "gen:wallet": "tsx scripts/generate-wallet.ts",
+    "gen:agents": "bash scripts/register-agents.sh"
+  },
+  "dependencies": {
+    "@injectivelabs/networks": "^1.20.17",
+    "@injectivelabs/sdk-ts": "^1.20.17",
+    "@injectivelabs/ts-types": "^1.20.17",
+    "@injectivelabs/utils": "^1.20.17",
+    "@injectivelabs/wallet-base": "1.20.17",
+    "@injectivelabs/wallet-core": "1.20.17",
+    "@injectivelabs/wallet-evm": "1.20.17",
+    "@injectivelabs/wallet-strategy": "1.20.17",
+    "lucide-react": "^1.21.0",
+    "motion": "^12.40.0",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "tailwindcss": "^4",
+    "tsx": "^4.22.4",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.0.0"
+}

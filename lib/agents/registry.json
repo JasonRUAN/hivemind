@@ -1,0 +1,42 @@
+{
+  "network": "testnet",
+  "registry": null,
+  "registeredAt": "2026-06-25T06:02:43.966Z",
+  "agents": {
+    "researcher": {
+      "agentId": "38",
+      "identityTuple": "eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:38",
+      "cardUri": "ipfs://bafkreibvogvyxanckho3qzroixwsjb2zx4msko5ni3immyodxqkojix2w4",
+      "scanUrl": "https://8004scan.io/agent/eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:38",
+      "registryUrl": "https://agents.injective.com/agent/38"
+    },
+    "strategist": {
+      "agentId": "39",
+      "identityTuple": "eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:39",
+      "cardUri": "ipfs://bafkreicmpu3tfq3yhdjchldpmydpssg7qdmo7gvjrx46tlfki42awk32bq",
+      "scanUrl": "https://8004scan.io/agent/eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:39",
+      "registryUrl": "https://agents.injective.com/agent/39"
+    },
+    "risk": {
+      "agentId": "40",
+      "identityTuple": "eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:40",
+      "cardUri": "ipfs://bafkreiguknfv3azv7i5z5o3uiaaw6dgfrk5wdw24kilgunkq4s2d2r5t6q",
+      "scanUrl": "https://8004scan.io/agent/eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:40",
+      "registryUrl": "https://agents.injective.com/agent/40"
+    },
+    "trader": {
+      "agentId": "41",
+      "identityTuple": "eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:41",
+      "cardUri": "ipfs://bafkreid2mmzgj6pdebri52d5x5oqn7a2gx5zp24eiwrxd63te372utq3am",
+      "scanUrl": "https://8004scan.io/agent/eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:41",
+      "registryUrl": "https://agents.injective.com/agent/41"
+    },
+    "auditor": {
+      "agentId": "42",
+      "identityTuple": "eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:42",
+      "cardUri": "ipfs://bafkreihgkia3p4p55nfsbtmsjkxmj7y4giv47vtx6lfq67wob4mvaqmrby",
+      "scanUrl": "https://8004scan.io/agent/eip155:1439:0x8004A818BFB912233c491871b3d84c89A494BD9e:42",
+      "registryUrl": "https://agents.injective.com/agent/42"
+    }
+  }
+}
